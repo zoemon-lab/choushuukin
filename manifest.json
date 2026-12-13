@@ -1,0 +1,27 @@
+{
+  "name": "チョウシュウキン｜教材費・行事費の納付状況",
+  "short_name": "チョウシュウキン",
+  "description": "集める物：名前・1人の金額・締め切り・集め方（現金・口座引き落とし）・対象の学級。表：子ども×集める物のマスをタップ→済（その日の日付）、長押しや詳細で「一部（○円）」「免除」「後で（就学援助など）」「返金」。集計：対象人数×金額＝集める額",
+  "id": "/choushuukin/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#ca8a04",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
